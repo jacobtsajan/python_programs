@@ -1,0 +1,5 @@
+The quick brown fox jumps over the lazy dog.
+Python is an amazing programming language.
+1234567890!@#$%^&*()_+-=[]{}|;:'",.<>?/~`
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Every line is a new thought or a piece of randomness.
